@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or '膳所高等学校吹奏楽班OB会の公式サイト。入会案内と、演奏会・コンクールの記録を掲載しています。' }}">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="top">
+  <a class="brand" href="index.html"><span>膳所高等学校</span> 吹奏楽班OB会</a>
+  <nav aria-label="メニュー">
+  {% for f,t in nav %}<a href="{{ f }}"{% if f==file %} aria-current="page"{% endif %}>{{ t }}</a>
+  {% endfor %}</nav>
+</header>
+<main id="main">
+{% block main %}<article class="prose"><h1>{{ title }}</h1>
+{{ body }}</article>{% endblock %}
+</main>
+<footer>
+  <p><strong>{{ site.name }} 事務局</strong><br><span lang="en">{{ site.name_en }}</span><br>{{ site.email_display }}<br><small>（あっと）は @ に置き換えてください。</small></p>
+  <p>関連サイト<br><a href="http://www.zeze-h.shiga-ec.ed.jp/">膳所高等学校</a>、<a href="https://dousoukai.site/zezekoukou/">膳所高等学校同窓会</a>、<a href="https://shiga-suiren.com/">滋賀県吹奏楽連盟</a></p>
+</footer>
+</body>
+</html>

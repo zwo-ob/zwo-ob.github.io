@@ -1,0 +1,843 @@
+# 現役の定期演奏会
+# 編集するときの注意: 字下げ(半角スペース)をそろえてください。t: は曲名や結果の1行です。
+- number: 1
+  date: 1984年3月31日
+  venue: 滋賀会館
+  sections:
+  - name: Stage I
+    conductor: 若代 孝三
+    pieces:
+    - t: シンフォニア・ノビリッシマ (ロバート・ジェイガー)
+    - t: スペイン綺想曲 (リムスキー・コルサコフ)
+    - t: イベリア「映像」第３集より (クロード・アシール・ドビュッシー)
+    - t: 序曲 「春の猟犬」 (アルフレッド・リード)
+  - name: Stage II
+    conductor: 巻下 岳志
+    pieces:
+    - t: ポップス描写曲 メインストリートで (岩井 直溥)
+    - t: ウィ アー オール アローン (B.スキャッグス)
+    - t: フックト オン クラシックス (小島 里見編曲)
+    - t: ストレンジャー イン パラダイス (G.フォレスト)
+    - t: フィール ソー グッド (C.マンジョーネ)
+    - t: 日本のわらべ歌 (兼田 敏)
+      sub:
+      - t: I あんたがたどこさ
+      - t: II 子守り歌
+      - t: III 山寺のおしょうさん
+    - t: ディスコ・キッド (東海林 修)
+  - name: Encore
+    pieces:
+    - t: イギリス民謡組曲より III マーチ (R.Vaughan Williams)
+    - t: シルクロードのテーマ
+- number: 2
+  date: 1985年4月2日
+  venue: 大津市民会館大ホール
+  sections:
+  - name: Stage I
+    conductor: 若代 孝三
+    pieces:
+    - t: 海の歌 (レックス・ミッチェル)
+    - t: 舞踏組曲「三角帽子」より (アヌエル・デ・ファリア)
+      sub:
+      - t: 粉屋の踊り
+      - t: 終幕の踊り
+    - t: ディオニソスの祭 (フローレント・シュミット)
+  - name: Stage II
+    conductor: 長澤 裕幸
+    pieces:
+    - t: ダンシング・クイーン (Benny Andersson Stig Anderson & Bjorn Ulaeus)
+    - t: はるのうた (前田 昌宏編曲)
+      sub:
+      - t: 'Solist: 前田 昌宏'
+    - t: 夕やけこやけ～夕日 (岩井 直溥編曲)
+    - t: スマイル ～テリーのテーマ (チャーリー・チャップリン)
+    - t: 飾りのついた四輪馬車 (リチャード・ロジャース)
+    - t: 「アニー」より 交響的展望 (チャールズ・ストラウス)
+  - name: Encore
+    pieces:
+    - t: ミュージカル「キャッツ」より「メモリー」
+    - t: マーチ「サーカスビー」 (H.フィルモア)
+- number: 3
+  date: 1986年4月2日
+  venue: 大津市民会館大ホール
+  sections:
+  - name: Stage I
+    conductor: 若代 孝三
+    pieces:
+    - t: ビバ・ムシカ！ (アルフレッド・リード)
+    - t: 愁映 (保科 洋)
+    - t: 交響詩「ローマの祭」より (オットリーノ・レスピーギ)
+      sub:
+      - t: チルチェンセス
+      - t: 主顕祭
+  - name: Stage II
+    conductor: 岩井 直溥
+    pieces:
+    - t: この女こそは (フリオ・イグレシアス)
+    - t: 太郎メドレー (岩井 直溥編曲)
+    - t: ナイト・バーズ (William Sharpe & Roger Odell)
+  - name: Stage III
+    conductor: 巻下 峠実
+    pieces:
+    - t: 高度な技術への指標 (河辺 公一)
+    - t: サウンド・オブ・ミュージック (Richard Rodgers & Oscar Hammerstein II)
+    - t: 歌劇「イーゴリ公」より ダッタン人の踊り (アレクサンドル・ボロディン)
+  - name: Encore
+    pieces:
+    - t: '?'
+- number: 4
+  date: 1987年4月2日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、井沢 陽
+  sections:
+  - name: Stage I
+    pieces:
+    - t: 「キャンディード」序曲 (L.バーンスタイン)
+    - t: バリトンサクソフォーンとバンドのための「白鳥」 (C.サン＝サーンス)
+    - t: フェスティバル・バリエーション (C.T.スミス)
+  - name: Stage II
+    pieces:
+    - t: 楽器紹介 (木管編/弦楽器編)
+    - t: 楽器紹介 (金管編)
+    - t: 楽器紹介 (打楽器編～)
+    - t: ビギン・ザ・ビギン (C.ポーター)
+    - t: ピンク・パンサーのテーマ (H.マンシーニ)
+    - t: シング・シング・シング (L.プリマ)
+  - name: Stage III
+    pieces:
+    - t: 「１９４１」のマーチ (J.ウィリアムス)
+    - t: ウォルト・ディズニー・バンド・ショウケース (F.ウォール)
+    - t: ウェストサイド・ストーリー・セレクション (L.バーンスタイン)
+  - name: Encore
+    pieces:
+    - t: エンターティナー (S.ジョプリン)
+    - t: 「カバレリア・ルスティカーナ」より 間奏曲 (P.マスカーニ)
+- number: 5
+  date: 1988年3月21日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、目片 利道
+  sections:
+  - name: Stage I
+    pieces:
+    - t: ファースト・プロセッショナル・ファンファーレ (E.ハワース)
+    - t: 吹奏楽のためのインヴェンション 第１番 (内藤 淳一)
+    - t: シンフォニック・ガーシュイン (G.ガーシュイン)
+    - t: 交響組曲「シェエラザード」より 第４楽章 (R.コルサコフ)
+  - name: Stage II
+    pieces:
+    - t: フックト・オン・クラシックス vol.３ (楽器紹介) (小島 里美編曲)
+    - t: A列車で行こう (B.ストレイホーン)
+    - t: 吹奏楽のための「越後獅子」 (小山 清茂)
+  - name: Stage III
+    pieces:
+    - t: 音楽祭のプレリュード (A.リード)
+    - t: 吹奏楽のための第２組曲より (A.リード)
+      sub:
+      - t: I Son Montuno
+      - t: III Guaracha
+      - t: IV Paso Doble "A la Corrida!"
+    - t: 気高きカスケード連峰の歌 (A.リード)
+  - name: Encore
+    pieces:
+    - t: ティコ・ティコ (Z.アブロー)
+    - t: マーチ「バーナムとベイリーのお気に入り」 (C.キング)
+    - t: 星に願いを
+- number: 6
+  date: 1989年3月21日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、多林 秀年
+  sections:
+  - name: Stage I
+    pieces:
+    - t: マーチ・オーパス・ワン (浦田 健次郎)
+    - t: ユーフォニアムとバンドの為のファンタジア (ゴードン・ジェイコブ)
+    - t: イタリア奇想曲 (チャイコフスキー)
+  - name: Stage II
+    pieces:
+    - t: '''89・ザ・余興・オン・ステージ (余興企画部)'
+    - t: 虹の彼方に (ハロルド・アーレン)
+    - t: バレエ組曲「パイナップル・ポール」 第１番より (アーサー・サリバン)
+  - name: Stage III
+    pieces:
+    - t: バレエ組曲「ガイーヌ」 (アラム・ハチャトゥリャン)
+  - name: Encore
+    pieces:
+    - t: ラデツキー行進曲 (J.シュトラウスI世)
+- number: 7
+  date: 1990年4月1日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、内藤 良和
+  sections:
+  - name: Stage I
+    pieces:
+    - t: かじ屋のポルカ (J.シュトラウス)
+    - t: 岸辺のモリー (P.A.グレンジャー)
+    - t: 主よ，人の望みの喜びよ (J.S.バッハ)
+    - t: 交響曲第８番より 終楽章 (A.ドヴォルザーク)
+  - name: Stage II
+    pieces:
+    - t: '"王子様 パリッ！！" (余興企画部)'
+    - t: コーラスライン・メドレー (M.ハムリッシュ)
+    - t: スターウォーズ・メドレー (J.ウィリアムス)
+  - name: Stage III
+    pieces:
+    - t: 交響詩「ローマの松」 (O.レスピーギ)
+  - name: Encore
+    pieces:
+    - t: '?'
+- number: 8
+  date: 1991年3月30日
+  venue: 大津市民会館大ホール
+  conductor: 花石 眞人、若代 孝三、今西 雅也
+  sections:
+  - name: Stage I
+    pieces:
+    - t: ローエングリンより 第三幕への前奏曲 (Richard Wagner)
+    - t: 神々の黄昏より ジークフリートの葬送行進曲 (Richard Wagner)
+    - t: タンホイザー序曲 (Richard Wagner)
+  - name: Stage II
+    pieces:
+    - t: バック・トゥー・ザ・フューチャー (Alan Silvestri)
+    - t: 呪文と踊り -第８回演奏会余興- (John Barnes Chance)
+    - t: サウンド・オブ・ミュージック・メドレー (Richard Rodgers)
+  - name: Stage III
+    pieces:
+    - t: ロデオより4つのダンスエピソード (Aaron Copland)
+      sub:
+      - t: カウボーイの休日 - Buckaroo Holiday
+      - t: 牧場の夜想曲 - Corral Nocturne
+      - t: 土曜日の夜のワルツ - Saturday Night Waltz
+      - t: 踊り - Hoe-Down
+  - name: Encore
+    pieces:
+    - t: ？
+- number: 9
+  date: 1992年4月2日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、花石 眞人、朝香 知己
+  sections:
+  - name: Stage I
+    pieces:
+    - t: 巫女の詠えるうた (大栗 裕)
+    - t: 吹奏楽のための第二組曲 (G.ホルスト)
+      sub:
+      - t: マーチ
+      - t: 無言歌
+      - t: 鍛冶屋の歌
+      - t: ダーガソンの幻想
+  - name: Stage II
+    pieces:
+    - t: '"リソゲッヒ=タガニーゼ"を探せ！ (余興企画部)'
+    - t: Ａ列車で行こう (B.ストレーホーン/岩井 直溥編曲)
+    - t: サウス・ランパート・ストリート・パレード (R.バデューク & B.ハガート/岩井 直溥編曲)
+  - name: Stage III
+    pieces:
+    - t: バレエ音楽 「白鳥の湖」 (P.I.チャイコフスキー/淀 彰編曲)
+      sub:
+      - t: 第二幕の情景
+      - t: 第一幕の情景
+      - t: ワルツ
+      - t: ハンガリーの踊り(チャルダッシュ)
+      - t: スペインの踊り
+      - t: 小さい白鳥たちの踊り
+      - t: 終曲の情景
+  - name: Encore
+    pieces:
+    - t: '?'
+- number: 10
+  date: 1993年4月3日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、花石 眞人、赤池 知生
+  sections:
+  - name: Stage I
+    pieces:
+    - t: 目覚めよと呼ぶ声が聞こえ (J.S.Bach/Alfred Reed編曲)
+    - t: リンカーン・センター・オーバーチュア (R.Hermann)
+    - t: 狂詩曲「スペイン」 (E.Chabrier/L.Cailliet編曲)
+  - name: Stage II
+    pieces:
+    - t: 雨にぬれても －「明日に向かって撃て」より (B.Bacharach/O.Shoji編曲)
+    - t: ムーン・リバー －「ティファニーで朝食を」より (H.Mancini/K.Urata編曲)
+    - t: スタンド・バイ・ミー －「スタンド・バイ・ミー」より (B.E.King & J.Leiber & M.Stoller/J.Vinson編曲)
+    - t: 余興 ～余響まで御一緒に～ (余興企画部)
+  - name: Stage III
+    pieces:
+    - t: 吹奏楽のためのラプソディー (外山 雄三/藤田 玄幡編曲)
+    - t: 吹奏楽のための木挽歌 (小山 清茂)
+  - name: Encore
+    pieces:
+    - t: 仮面舞踏会より『ギャロップ』 (ハチャトゥリアン)
+- number: 11
+  date: 1994年4月10日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、花石 眞人、北山 佳史
+  sections:
+  - name: Stage I
+    pieces:
+    - t: ブルー・インパルス (斉藤 高順)
+    - t: 古祀 (保科 洋)
+    - t: シチリア島の夕べの祈り (Giuseppe Verdi)
+  - name: Stage II
+    pieces:
+    - t: 目撃者 (野呂 一生 /真島 俊夫編曲)
+    - t: クラリネットとバンドのための "メモリーズ・オブ・ユー" (Eubie Blake /真島 俊夫編曲)
+    - t: 余興 (余興企画部)
+  - name: Stage III
+    pieces:
+    - t: 組曲 「道化師」より (Domitri Kabalevsky /藤田 玄幡編曲)
+      sub:
+      - t: Prologue
+      - t: Comedian's Gallop
+      - t: March
+      - t: Waltz
+      - t: Pantmime
+      - t: Intermezzo
+      - t: Little Lyrical Scene
+      - t: Gavotte
+      - t: Scherzo
+      - t: Epilogue
+    - t: 歌劇「イーゴリ公」より "だったん人の踊り" (Alexander Borodin /Mark H.Hindsley編曲)
+  - name: Encore
+    pieces:
+    - t: マーチ「秋空に」 (上岡 洋一)
+    - t: 「くるみ割り人形」より"花のワルツ" (チャイコフスキー)
+- number: 12
+  date: 1995年4月2日
+  venue: 守山市民ホール
+  conductor: 若代 孝三、花石 眞人、寺田 直美
+  sections:
+  - name: ファンファーレ
+  - name: 第１幕 －四季－
+    pieces:
+    - t: マーチ「緑の風」 (後藤 洋)
+    - t: コーラル・ブルー 沖縄民謡「谷茶前」の主題による交響的印象 (真島 俊夫)
+    - t: 愁映 (保科 洋)
+    - t: 行進曲「輝く銀嶺」 (斎藤 高順)
+    - t: 序曲「春の猟犬」 (Alfred Reed)
+  - name: 第２幕
+    pieces:
+    - t: 余興 －We are 宴tertainer－ (余興企画部)
+    - t: ティコ・ティコ (Zequinha Abrew)
+    - t: 踊りあかそう (F. Loewe)
+  - name: 第３幕
+    pieces:
+    - t: バレエ音楽「三角帽子」より "終幕の踊り" (Manuel de Falla)
+    - t: スペイン奇想曲 (N.Rimsky-Korsakov)
+  - name: Encore
+    pieces:
+    - t: 序曲「春の猟犬」より (Alfred Reed)
+- number: 13
+  date: 1996年4月3日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、小山 徹也、池島 幸太郎(D.M.)
+  sections:
+  - name: Stage 1 －Drill Stage
+    pieces:
+    - t: '?'
+  - name: Stage 2
+    pieces:
+    - t: イタリア奇想曲 (P.Tchaikowsky)
+    - t: 組曲 「くるみ割り人形」より (P.Tchaikowsky)
+      sub:
+      - t: 小序曲 "Overture Miniature"
+      - t: 行進曲 "March"
+      - t: あし笛の踊り "Dance of the Flutes"
+      - t: 花のワルツ "Waltz of the Flowers"
+    - t: 「幻想交響曲」より 第５楽章「サバトの夜の夢」 (H.Berlioz)
+  - name: Stage 3
+    pieces:
+    - t: 八代将軍吉宗 (池辺 晋一郎)
+    - t: 企画ステージ Zeze Collection '96
+    - t: 王様のレストランより "BON COURAGE!!～勇気～" (服部 隆之)
+    - t: THE ADDAMS FAMILY (Vic Mizzy)
+    - t: テキーラ (Chuck Rio)
+  - name: Encore
+    pieces:
+    - t: '?'
+- number: 14
+  date: 1997年4月4日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三、黒田 鉄平、服部 まひろ(D.M.)
+  sections:
+  - name: Stage 1
+    pieces:
+    - t: 管楽器のための古典組曲 (伊藤 康英)
+    - t: 組曲第７番ト短調より「サラバンド」 (G.F.ヘンデル)
+    - t: 「アラディン」組曲より (C.ニールセン)
+      sub:
+      - t: 1. マーチ
+      - t: 2. アラディンの踊りと朝霧の踊り
+      - t: 7. 黒人の踊り
+  - name: Stage 2
+    pieces:
+    - t: コンサートマーチ 「テイク・オフ」 (建部 知弘)
+    - t: ディズニー・ファンティイリュージョン (Takashi Hoshibe編曲)
+    - t: 企画ステージ「春の大地」
+  - name: Stage 3 －Drill Stage
+    pieces:
+    - t: SUMMON THE HEROES (John Williams)
+    - t: FROM A DISTANCE (John Williams)
+    - t: SAMBA NOVA (Jay Dawson)
+    - t: ALL THINGS BRIGHT AND BEAUTIFUL (John Rutter)
+  - name: Encore
+    pieces:
+    - t: なし
+- number: 15
+  date: 1998年3月31日
+  venue: 大津市民会館大ホール
+  conductor: 竹内 順一、志村 真理子、深田 由香里(D.M)
+  sections:
+  - name: Stage 1 ～Drill Stage
+    pieces:
+    - t: ESTANCIA (Jay Dawson)
+    - t: Rachmaninoff Portrait (Jay Dawson編曲)
+    - t: THE SUMMER KNOWS (Jay Dawson編曲)
+    - t: TUESDAY AFTERNOON (Tom Wallace)
+  - name: Stage 2
+    pieces:
+    - t: 祝典序曲 (Shostakovich)
+    - t: 「サムソンとデリラ」よりバッカナール (C.Saint-Saens /Leigh D.Steiger編曲)
+    - t: VILIA (Franz Lehar /Alfred Reed編曲)
+    - t: 吹奏楽のための「神話」－天の岩屋戸の物語による－ (大栗 裕)
+  - name: Stage 3
+    pieces:
+    - t: 踊りあかそう
+    - t: ウエストサイド・ストーリー・メドレー
+    - t: 「コーラスライン」より ワン～君だけは
+    - t: カーペンターズ・フォーエバー
+  - name: Encore
+    pieces:
+    - t: 海のトリトン
+    - t: 威風堂々 (E.エルガー)
+- number: 16
+  date: 1999年3月30日
+  venue: 大津市民会館大ホール
+  conductor: 若代 孝三
+  sections:
+  - name: Stage 1
+    pieces:
+    - t: プレリュードとマーチ (Ray Luke)
+    - t: 「エグモント」序曲 (L.v.Beethoven /Theo.Moses-Tobani編曲)
+    - t: 風のかたらひ (櫛田 てつ之扶(Tetsunosuke Kushida))
+      sub:
+      - t: 'Solo Clarinet: 若代 孝三'
+    - t: 吹奏楽のための第一組曲変ホ長調より (Gustav Holst)
+      sub:
+      - t: シャコンヌ
+      - t: 行進曲
+    - t: 吹奏楽のための第二組曲ヘ長調より (Gustav Holst)
+      sub:
+      - t: 無言歌
+      - t: ダーガソンの幻想
+  - name: Stage 2
+    pieces:
+    - t: スクリーン・ミュージック・アラウンド・ザ・ワールド (小長谷 宗一編曲)
+    - t: ポーギーとベス (George Gershwin)
+      sub:
+      - t: 'Solo Saxophone: 由本 明子'
+    - t: 企画ステージ －Japanese Folk Song
+    - t: ひょっこりひょうたん島 (宇野 誠一郎 /山下 国俊編曲)
+    - t: ハリウッド万歳 (Richard A. Whiting /岩井 直溥編曲)
+  - name: Encore
+    pieces:
+    - t: ワシントン・ポスト (J.P.Sousa)
+    - t: サライ
+- number: 17
+  date: 2000年3月29日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: Stage I
+    pieces:
+    - t: ヴィヴァ・ムシカ (A.リード)
+    - t: イギリス民謡組曲 (R.V.ウィリアムス)
+    - t: 吹奏楽のための第二組曲 (A.リード)
+  - name: Stage II
+    pieces:
+    - t: 企画ステージ ～時間がないんだ 青春は！！～
+  - name: Stage III
+    pieces:
+    - t: ディズニー・ファンティリュージョン！ (星出 尚志編曲)
+    - t: セサミ・ストリート (横内 章次編曲)
+    - t: アニメ・メドレー 久石 譲 作品集 (森田 一浩編曲)
+    - t: アメリカン・グラフティーIII (岩井 直溥編曲)
+  - name: Encore
+    pieces:
+    - t: なし
+- number: 18
+  date: 2001年3月28日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: Stage I
+    pieces:
+    - t: トッカータ (G.フレスコバルディ)
+    - t: ハンガリア小狂詩曲 (A.ベーゼンドルファー)
+    - t: 第六組曲 (A.リード)
+  - name: Stage II
+    pieces:
+    - t: 企画☆ステージ「夢」
+  - name: Stage III
+    pieces:
+    - t: ディズニー・メドレー (真島 俊夫編曲)
+    - t: マジック・スライド (W.ラーゼロムス)
+    - t: ひき潮 (R.マックスウェル)
+    - t: 映画「ターザン」より トゥ・ワールズ (P.コリンズ)
+  - name: Encore
+    pieces:
+    - t: '?'
+- number: 19
+  date: 2002年3月29日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: Stage I
+    pieces:
+    - t: ガリバー旅行記 (B.Appermont)
+    - t: メリーウィドウより「ヴィリア」 (F.Lehar)
+    - t: ロンドン模写 (M.Camphouse)
+  - name: Stage II
+    pieces:
+    - t: 企画ステージ「みち」
+  - name: Stage III
+    pieces:
+    - t: 星条旗よ永遠なれ (J.P Sousa /真島 俊夫編曲)
+    - t: ジャパニーズグラフィティIV (星出 尚志編曲)
+    - t: ア・ディープ(海溝) (塩谷 哲 /久石 譲編曲)
+    - t: マンボ・ジャンボ (P.Prado)
+  - name: Encore
+    pieces:
+    - t: Believe(生きもの地球紀行テーマソング) (杉本 竜一 /鈴木 英史編曲)
+- number: 20
+  date: 2003年3月27日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第１部
+    pieces:
+    - t: 夢と勇気、憧れ、希望 (内藤 淳一)
+    - t: 古代の歌 (Stephen Bulla)
+    - t: 第一組曲 (Alfred Reed)
+      sub:
+      - t: March
+      - t: Melody
+      - t: Rug
+      - t: Gallop
+  - name: 第２部
+    pieces:
+    - t: 企画ステージ「猫とシンデレラ」
+  - name: 第３部
+    pieces:
+    - t: おさかな天国 (？矢 俊彦 /山里 佐和子編曲)
+    - t: The Splendid Field (田所 理央)
+    - t: フィンガー５ メドレー (井上 忠夫, 都？俊一 /山里 佐和子編曲)
+    - t: シルクロード (喜太郎 /藤田 玄幡編曲)
+    - t: スーパーカリフラジリスティックエクスピアリドーシャス (Richard M. Sherman, Robert B. Sherman /星出 尚志編曲)
+  - name: Encore
+    pieces:
+    - t: '?'
+- number: 21
+  date: 2004年3月29日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第１部
+    pieces:
+    - t: 献呈と勝利 (David Shaffer)
+    - t: 「ローマ組曲」より (Georges Bizet)
+      sub:
+      - t: Andante
+    - t: 第５組曲 (Alfred Reed)
+  - name: 第２部
+    pieces:
+    - t: 企画ステージ
+  - name: 第３部
+    pieces:
+    - t: サンダーバード (森田 一浩編曲)
+    - t: 銀の龍の背にのって (中島 みゆき)
+    - t: 宮崎駿 アニメ・メドレー (久石 譲)
+    - t: DISCO 70's (山下 国俊編曲)
+    - t: Under The Sea (Aran Menken)
+  - name: Encore
+    pieces:
+    - t: 女子十二楽坊「奇跡」(梁剣峰 /山里佐和子編曲)
+- number: 22
+  date: 2005年3月31日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第1部
+    pieces:
+    - t: 力強い序曲 (J.バーンズ)
+    - t: イギリス民謡組曲 (R.V.ウィリアムズ)
+    - t: ソレムニタス (F.チェザリーニ)
+  - name: 第2部
+    pieces:
+    - t: 企画ステージ 自作劇「Heart/Hurt」(Hurtは180度回転)
+  - name: 第3部
+    pieces:
+    - t: Mission:IMPOSSIBLE (Lalo Schifrin /山下 国俊編曲)
+    - t: 人生のメリーゴーランド～「ハウルの動く城」より (久石 譲)
+    - t: メインストリート・エレクトリカル・パレード (佐橋 俊彦編曲)
+    - t: スターウォーズ・コンサート・セレクション (J.ウィリアムズ /真島 俊夫編曲)
+  - name: Encore
+    pieces:
+    - t: マツケンサンバII (宮川 彬良)
+- number: 23
+  date: 2006年3月27日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第1部
+    pieces:
+    - t: Merry-Go-Round (P.スパーク)
+    - t: Winds of Morocco (R.シェルドン)
+    - t: マーチ「春風」 (南 俊明)
+    - t: AWAYDAY (A.ゴープ)
+  - name: 第2部
+    pieces:
+    - t: 企画ステージ 自作劇「わたしのたからもののたからものはわたし」
+  - name: 第3部
+    pieces:
+    - t: 映画「ターザン」より Two Worlds (P.コリンズ)
+    - t: 映画「タイタニック」より My heart will go on (J.ホーナー)
+    - t: Pecori Night (B.マーティン, P.コウルター /小島 里美編曲)
+    - t: カーペンターズ・フォーエバー (真島 俊夫編曲)
+  - name: Encore
+    pieces:
+    - t: 青春アミーゴ (Shusui/Frederik Hult/Jonas Engstrand/Ola Larsson)
+- number: 24
+  date: 2007年3月27日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第1部
+    pieces:
+    - t: スリップストリーム (P.スパーク)
+    - t: プロセルピナの丘～吹奏楽のための交響的牧歌～(A.リード)
+    - t: 素晴らしき３つの冒険 (P.スパーク)
+      sub:
+      - t: I. 海底２万マイル
+      - t: II. 気球に乗って５週間
+      - t: III. 80日間世界一周
+  - name: 第2部
+    pieces:
+    - t: 企画ステージ 自作劇「心和音－sound－」
+  - name: 第3部
+    pieces:
+    - t: チャンピオーネ (ORANGE RANGE /山下 国俊編曲)
+    - t: アメリカン・グラフィティX (岩井 直博編曲)
+    - t: 虹の彼方に (H.アーレン /森田 一浩編曲)
+    - t: ユーロビート・ディズニー・メドレー (磯崎 敦博編曲)
+  - name: Encore
+    pieces:
+    - t: YOUNG MAN(Y.M.C.A.) (J.Morali /高沢 智晶編曲）
+- number: 25
+  date: 2008年4月1日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第１部
+    pieces:
+    - t: コンサート・マーチ「メイド・イン・ヨーロッパ」 (パヴェル・スタニェク)
+    - t: 第５組曲「インターナショナル・ダンス」より第２楽章 サラバンド (アルフレッド・リード)
+    - t: 十二夜 (アルフレッド・リード)
+  - name: 第２部
+    pieces:
+    - t: 自作劇「Sign～過去からの贈りもの～」
+  - name: 第３部
+    pieces:
+    - t: HERO～Main Title～ (服部 隆之/山里 佐和子 編)
+    - t: I should be so lucky (M.Stock、M.Aitken、P.Waterman/野崎 雅久 編)
+    - t: Time to say goodbye (ドン・キャンベル 編)
+    - t: Don't stop me now (フレディ・マーキュリー/郷山 幹男 編)
+- number: 26
+  date: 2009年3月26日
+  venue: 大津市民会館大ホール
+  conductor: 山川 すみ男
+  sections:
+  - name: 第１部
+    pieces:
+    - t: Viva Musica! (A.Reed)
+    - t: ヨークシャー・バラード (J.Barnes)
+    - t: タンタン - 太陽の神殿 - (Dirk Brosse)
+  - name: 第２部
+    pieces:
+    - t: 自作劇「Second Message ～桜色の奇跡～」
+  - name: 第３部
+    pieces:
+    - t: ガレリオ OP (vs. ～知覚と快楽の螺旋～) (福山 雅治/小島 里美 編)
+    - t: Sparkling Samba (Gilbert Tinner)
+    - t: 篤姫 (吉俣 良/高木 登古 編)
+    - t: カトゥーン・ヒーローズ (AQUA/Frank Bernaerts 編)
+- number: 27
+  date: 2010年3月30日
+  venue: 大津市民会館大ホール
+  conductor: 平野 正信
+  sections:
+  - name: 第１部
+    pieces:
+    - t: CREST of HONOR (David Gillingham)
+    - t: 主よ、人の望みの喜びよ (Johann Sebastian Bach/Alfred Reed 編)
+    - t: 宇宙の音楽 (Philip Sparke)
+  - name: 第２部
+    pieces:
+    - t: 自作劇「delicious ～ありがとうの魔法～」
+  - name: 第３部
+    pieces:
+    - t: JUMP (郷間 幹男 編)
+    - t: 情熱大陸 (葉加瀬太郎/石毛 里佳 編)
+    - t: My Heart Will Go On (James Horner/Richard Saucedo 編)
+    - t: Omens of Love (T-SQUARE/真島 俊夫 編)
+- number: 28
+  date: 2011年3月28日
+  venue: 大津市民会館大ホール
+  sections: []
+- number: 29
+  date: 2012年3月27日
+  venue: 大津市民会館大ホール
+  conductor: 平野 正信
+  sections:
+  - name: 第１部
+    pieces:
+    - t: Merry Go Round (Philip Sparke)
+    - t: 夕べの祈り (William G.Harbinson)
+    - t: DANZA SINFONICA (James Barnes)
+  - name: 第２部
+    pieces:
+    - t: '"Traveler"'
+  - name: 第３部
+    pieces:
+    - t: 魔法にかけられて (Alan Menken/鈴木 英史 編)
+    - t: 宝島 (和泉 宏隆/真島 俊夫 編)
+    - t: ニューシネマパラダイス (Andrea Morricone andEnnio Morricone/大島 ミチル 編)
+    - t: DIAMONDS (奥居 香/山下 国俊 編)
+- number: 30
+  date: 2013年3月26日
+  venue: 大津市民会館大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第I部
+    pieces:
+    - t: 翼とともに～ファンファーレと序曲～ (ジュリー・ジルー)
+    - t: コンサート・マーチ「テイク・オフII」 (建部 知弘)
+    - t: 陽はまた昇る～2011年3月に起きた日本の地震と津波の被災者のために～ (フィリップ・スパーク)
+    - t: 組曲「シバの女王 ベルキス」 (O.レスピーギ/木村 吉宏 編)
+  - name: 第II部
+    pieces:
+    - t: メイン・ストリート・エレクトリカル・パレード (佐橋 俊彦)
+    - t: サンバ・エキスプレス (真島 俊夫)
+    - t: '"レ・ミゼラブル"より「かなわぬ夢」 (クロード.M.シェーンベルク/杉本 幸一 編)'
+    - t: ディープ・パープル・メドレー (佐橋 俊彦)
+- number: 31
+  date: 2014年3月26日
+  venue: 大津市民会館大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第I部
+    pieces:
+    - t: ルイ・ブルジョワの賛歌による変奏曲 (クロード・トーマス・スミス)
+    - t: マーチ「スパイラル・タワー」 (鈴木 英史)
+    - t: クワイエット・モーメント (フィリップ・スパーク)
+    - t: オセロ (アルフレッド・リード)
+  - name: 第II部
+    pieces:
+    - t: スカイ・ハイ (建部 知弘 編)
+    - t: ラテンメドレー ～ El Cumbanchero・Mambo No. 5・Copacabana～
+    - t: ユー・レイズ・ミー・アップ (高橋 宏樹 編)
+    - t: シング・シング・シング (岩井 直溥 編)
+- number: 32
+  date: 2015年3月26日
+  venue: 大津市民会館大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第１部
+    pieces:
+    - t: 華麗なる舞曲 (クロード・トーマス・スミス)
+    - t: マードックから最後の手紙 (樽屋 雅徳)
+    - t: 波の見える風景 (真島 俊夫)
+    - t: 「GR」より シンフォニック・セレクション (天野 正道)
+  - name: 第２部
+    pieces:
+    - t: 恋はあせらず (金山 徹)
+    - t: 企画ステージ～映画メドレー～
+    - t: カーペンターズ・フォーエバー (真島 俊夫 編)
+    - t: タイムトゥーセイグッバイ (ドン・キャンベル)
+    - t: マンテカ (真島 俊夫 編)
+- number: 33
+  date: 2016年3月28日
+  venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第I部
+    pieces:
+    - t: 序曲「春の猟犬」 (アルフレッド・リード)
+    - t: ウインドオーケストラのためのマインドスケープ (高 昌師)
+    - t: ヨハネス・ファンタジア (酒井 貴祐)
+    - t: 王は受け継がれゆく (エドワード・グレグソン)
+  - name: 第II部
+    pieces:
+    - t: サンバ・デ・ラヴズ・ユー (数原 晋)
+    - t: 企画ステージ～ゲーム音楽メドレー～
+    - t: サウス・ランパート・ストリート・パレード (岩井 直溥 編)
+    - t: 「もののけ姫」セレクション (森田 一浩 編)
+    - t: 合唱「あなたへ -旅立ちに寄せるメッセージ-」 (筒井 雅子 作詞/作曲)
+    - t: ハイスクール・ミュージカル (ジョン・ブランケン 編)
+- number: 34
+  date: 2017年3月27日
+  venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第I部
+    pieces:
+    - t: エル・カミーノ・レアル (アルフレッド・リード)
+    - t: トゥーランドット・セレクション (ジャコモ・プッチーニ/真島 俊夫 編)
+    - t: 花の歌 (福島 弘和)
+    - t: カンターベリーコラール (ヤン・ヴァン・デル・ロースト)
+    - t: パガニーニの主題による幻想変奏曲 (ジェームズ・バーンズ)
+  - name: 第II部
+    pieces:
+    - t: 千と千尋の神隠し～Spirited Away～ (森田 一浩 編)
+    - t: 企画ステージ～ぜすいズ・タイム・ボヤージュ～
+    - t: 恋のカーニバル (岩井 直溥 編)
+    - t: グレン・ミラーメドレー (森田 一浩 編)
+    - t: 合唱「３月９日」 (筒井 雅子 作詞/作曲)
+    - t: ヘアスプレー (マーク・シャイマン)
+- number: 35
+  date: 2018年3月26日
+  venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第I部
+    pieces:
+    - t: アルメニアン・ダンス パートI (アルフレッド・リード)
+    - t: デリー地方のアイルランド民謡 （パーシー・オルドリッジ・グレインジャー 編曲）
+    - t: エンジェルズ・イン・ジ・アーキテクチャー (フランク・ティケリ）
+    - t: 百年祭 （福島 弘和）
+    - t: ローザのための楽章 （マーク・キャンプハウス）
+  - name: 第II部
+    pieces:
+    - t: 吹奏楽のための交響的ファンタジー「ハウルの動く城」 (久石 譲/後藤 洋 編)
+    - t: 企画ステージ “ZWO's battle～Heroes×Villains～”
+    - t: ベニー・グッドマン・メドレー （岩井 直溥）
+    - t: ジェラート・コン・カフェ （真島 俊夫）
+    - t: モリコーネ・トリロジー （郷間 幹男 編曲）
+    - t: 「シカゴ」コレクション （ジョン・カンダー/金山 徹 編曲）
+- number: 36
+  date: 2019年3月27日
+  venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
+  sections:
+  - name: 第I部
+    pieces:
+    - t: グローバル・ヴァリエーション (ナイジェル・ヘス)
+    - t: マゼランの未知なる大陸への挑戦 （樽屋 雅徳）
+    - t: ビスマス・サイケデリアI (日景 貴文）
+    - t: さくらのうた （福田 洋介）
+    - t: ドラゴンの年（2017年版） （フィリップ・スパーク）
+  - name: 第II部
+    pieces:
+    - t: 映画「ジェラシック・パーク」よりサウンドトラック・ハイライト (ジョン・ウィリアムズ/ポール・ラヴェンダー 編)
+    - t: 企画ステージ “Power Of Music”
+    - t: エル・クンバンチェロ （ラファエル・エルナンデス/岩井 直溥 編）
+    - t: ラ・ラ・ランド （ジャスティン・ハーウィッツ/天野 正道 編）

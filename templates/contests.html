@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block main %}
+<h1>{{ title }}</h1>
+{{ body }}
+<nav class="jump" aria-label="年代を選ぶ">{% for d in contests|map(attribute='year')|map('string')|map('truncate',3,True,'',0)|unique|list|reverse %}<a href="#d{{ d }}0">{{ d }}0年代</a>{% endfor %}</nav>
+{% for g in contests|groupby('decade')|reverse %}<h2 class="decade" id="d{{ g.grouper }}">{{ g.grouper }}年代</h2>
+{% for y in g.list|reverse %}<section class="year" id="y{{ y.year }}">
+  <h3>{{ y.year }}<small>{{ y.era }}</small></h3>
+  <div>{% for e in y.entries %}<div class="entry">{% if e.group %}<h4>{{ e.group }}</h4>{% endif %}
+    <dl>{% if e.conductor %}<dt>指揮</dt><dd>{{ e.conductor }}</dd>{% endif %}
+    {% if e.pieces %}<dt>曲目</dt><dd>{% for p in e.pieces %}{{ p.t }}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>{% endif %}
+    {% if e.results %}<dt>結果</dt><dd>{% for r in e.results %}{{ r.t }}{% if r.note %} <small>（{{ r.note }}）</small>{% endif %}{% if r.video %} <a href="{{ r.video }}">演奏の動画</a>{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>{% endif %}</dl></div>
+  {% else %}<p class="hint">この年の記録を探しています。</p>{% endfor %}</div>
+</section>{% endfor %}{% endfor %}{% endblock %}

@@ -1,0 +1,40 @@
+# 膳所高等学校吹奏楽班OB会 Webサイト
+
+`main` ブランチを更新すると、確認のうえ自動で公開されます。
+
+## どこを直すか
+
+| 直したいもの | ファイル |
+|---|---|
+| 次の予定、お知らせ | `data/site.yml` |
+| OB演奏会、現役演奏会、コンクールの記録 | `data/ob_concerts.yml`、`data/school_concerts.yml`、`data/contests.yml` |
+| 役員、総会、連絡方法 | `pages/about.md` |
+| 入会、会費、口座 | `pages/join.md` |
+| 会則 | `pages/rules.md` |
+| 見た目 | `templates/`、`assets/style.css` |
+
+GitHubの画面でファイルを開き、鉛筆のボタンから編集できます。保存するときは「新しいブランチを作ってプルリクエストを出す」方を選び、ほかの人が確認してから取り込んでください。
+
+## 表紙とPDF
+
+- 表紙画像: `assets/covers/school-01.jpg`、`assets/covers/ob-01.jpg` のように置くと、その回に表示されます。
+- 公開版PDF: `assets/programs/school-01.pdf` のように置き、同じファイル名を `assets/programs/approved.txt` に1行で書きます。書いていないPDFがあると公開は止まります。
+
+このリポジトリは誰でも見られ、消したファイルも履歴に残ります。名簿を含むPDFの原本、WordPressのバックアップ、会員の連絡先は、一度も入れないでください。
+
+## 手元で確認する
+
+```
+pip install -r requirements.txt
+python build.py
+```
+
+`_site/index.html` をブラウザで開きます。
+
+## 最初の公開
+
+1. Settings → Pages → Source を「GitHub Actions」にする
+2. このフォルダの中身を `main` に入れる（`.github` フォルダも忘れずに）
+3. Settings → Branches で、`main` への変更に1名以上の承認を必須にする
+
+公開先: https://zwo-ob.github.io/

@@ -1,0 +1,5 @@
+_site/
+*.xml
+*.zip
+*.sql
+__pycache__/

@@ -1,0 +1,51 @@
+:root{--ink:#16262b;--lake:#0f4c5c;--pale:#e8f0f1;--line:#c5d3d6;--brass:#c08a1e;--mute:#53666c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.85 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic Medium",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--lake);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:2}
+.top,main,footer{max-width:1000px;margin:auto;padding-inline:20px}
+.top{padding-block:18px 0}
+.brand{font-weight:700;text-decoration:none;color:var(--ink);font-size:1.1rem}
+.top nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:6px;border-bottom:1px solid var(--line)}
+.top nav a{padding:8px 0;text-decoration:none;font-size:.92rem}
+.top nav a[aria-current]{box-shadow:inset 0 -3px var(--brass);font-weight:700}
+main{padding-block:36px 64px}
+h1,h2,h3,h4{line-height:1.4;text-wrap:balance}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);margin:0 0 20px}
+h2{font-size:1.35rem;margin:2.2em 0 .6em}h3{font-size:1.08rem;margin:1.6em 0 .3em}
+.prose{max-width:42em}
+.prose table{border-collapse:collapse;width:100%}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:8px 12px 8px 0;text-align:left;vertical-align:top}
+small{font-weight:400;color:var(--mute);font-size:.85rem}
+h2 small,h3 small{margin-left:.8em}
+.hint{color:var(--mute);font-size:.93rem;margin:.2em 0}
+.btn{display:inline-block;background:var(--lake);color:#fff;text-decoration:none;padding:10px 22px;border-radius:4px}
+.hero h1{font-size:clamp(2.1rem,7.5vw,4rem);line-height:1.25}
+.hero p{max-width:36em}
+.next{background:var(--pale);padding:20px 24px;margin-top:36px}.next h2{margin-top:0}.next p{margin:0}
+.news{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;margin:0}.news dd{margin:0}
+.bars{display:flex;align-items:flex-end;gap:2px;height:110px}
+.bars i{flex:1;background:var(--line);height:38%}.bars .k{background:var(--brass);height:100%}.bars .n{height:3px}
+.ends{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem;border-top:1px solid var(--ink)}
+.records ul{list-style:none;padding:0;border-top:1px solid var(--line)}
+.records li{display:flex;flex-wrap:wrap;gap:0 24px;padding:12px 0;border-bottom:1px solid var(--line)}
+.records li a{font-weight:700;flex:0 0 17em}.records li span{color:var(--mute)}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 30px}
+.jump a{border:1px solid var(--line);padding:4px 10px;text-decoration:none;min-width:44px;text-align:center}
+.concert,.year{display:grid;grid-template-columns:210px 1fr;gap:4px 32px;border-top:1px solid var(--line);padding:24px 0;scroll-margin-top:8px}
+.concert h2,.year h3{margin:0;font-size:1.45rem}.concert header p{margin:.3em 0;font-size:.93rem}
+.concert h2 small{display:block;margin:0}
+.concert img{width:150px;height:auto;border:1px solid var(--line);margin-top:8px}
+.program h3:first-child{margin-top:.2em}.program ul{margin:.2em 0;padding-left:1.3em}
+.year{padding:18px 0}.entry+.entry{margin-top:16px}.entry h4{margin:0;font-size:.98rem}
+.year dl{display:grid;grid-template-columns:3.2em 1fr;margin:0;gap:2px 8px}.year dt{color:var(--mute)}.year dd{margin:0}
+footer{border-top:1px solid var(--line);padding-block:24px 48px;display:flex;flex-wrap:wrap;gap:0 56px;font-size:.92rem}
+@media(max-width:640px){.concert,.year{grid-template-columns:1fr}.records li a{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.prose td:first-child{white-space:nowrap}
+.next p+p{margin-top:14px}.next strong{font-size:1.25rem}.next .btn{margin-top:2px}
+.concert img,.covers img{aspect-ratio:auto 480/679}
+.covers{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}.covers img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+@media(max-width:640px){.covers{grid-template-columns:repeat(3,1fr)}.covers a:nth-child(n+7){display:none}}

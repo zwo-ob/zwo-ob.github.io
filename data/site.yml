@@ -1,0 +1,18 @@
+# サイト全体の設定。次の演奏会などが決まったら next_event を書き換えます。
+name: 膳所高等学校吹奏楽班OB会
+name_en: Zeze Wind Orchestra Alumni Association
+email_display: zbob_office（あっと）yahoo.co.jp
+join_form: https://docs.google.com/forms/d/e/1FAIpQLSc-jUsPEacmvXt1P1ani8eODwk_oM3eo9g5tvcakEwfguk-GA/viewform
+
+# 次の予定。予定がないときは、下の字下げした行をすべて消します。note と url は省けます。
+next_event:
+  title: 第11回OB合同演奏会
+  date: 2027年7月18日（日）13:30開場／14:00開演
+  place: 大津市民会館 大ホール
+  note: 出演者と当日スタッフを募集しています。練習は1月9日（土）から始まります。
+  url: ob-concert-11.html
+
+# お知らせ。新しいものを上に足します。
+news: []
+#  - date: 2027年1月10日
+#    text: サイトを新しくしました。

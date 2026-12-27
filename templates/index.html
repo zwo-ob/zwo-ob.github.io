@@ -1,0 +1,30 @@
+{% extends "base.html" %}{% block main %}
+<section class="hero">
+  <h1>膳所高等学校<br>吹奏楽班OB会</h1>
+  <p>吹奏楽班は、1956年春の選抜高校野球の応援をきっかけに、翌1957年に発足しました。OB会は、卒業生どうしの親睦と現役班員の活動を支えています。</p>
+  <p><a class="btn" href="join.html">入会・現役支援の案内</a></p>
+</section>
+<section class="next">
+  <h2>次の予定</h2>
+  {% if site.next_event %}<p><strong>{{ site.next_event.title }}</strong><br>{{ site.next_event.date }}　{{ site.next_event.place }}{% if site.next_event.note %}<br>{{ site.next_event.note }}{% endif %}</p>{% if site.next_event.url %}<p><a class="btn" href="{{ site.next_event.url }}">募集要項を見る</a></p>{% endif %}
+  {% else %}<p>次回のOB合同演奏会は、日程が決まり次第お知らせします。</p>{% endif %}
+  {% if site.news %}<h2>お知らせ</h2><dl class="news">{% for n in site.news %}<dt>{{ n.date }}</dt><dd>{{ n.text }}</dd>{% endfor %}</dl>{% endif %}
+</section>
+<section class="years">
+  <h2><a href="contests.html">コンクールの軌跡</a></h2>
+  <div class="bars" aria-hidden="true">{% for y in contests %}<i class="{{ 'k' if y.kansai else 'p' if y.entries else 'n' }}"></i>{% endfor %}</div>
+  <div class="ends" aria-hidden="true"><span>{{ contests[0].year }}</span><span>{{ contests[-1].year }}</span></div>
+  <p>高い棒は関西大会に出場した年です。記録のある{{ contests|selectattr('entries')|list|length }}年のうち、{{ contests|selectattr('kansai')|list|length }}年にあたります。</p>
+</section>
+<section class="records">
+  <h2>演奏の記録</h2>
+  <p class="covers">{% for c in (school|selectattr('cover')|list)[-7:]|reverse %}<a href="school-concerts.html#c{{ c.number }}"><img src="{{ c.cover }}" alt="現役の第{{ c.number }}回定期演奏会 プログラム表紙" loading="lazy"></a>{% endfor %}</p>
+  <ul>
+    <li><a href="ob-concerts.html">OB合同演奏会</a><span>第{{ ob[0].number }}回〜第{{ ob[-1].number }}回（{{ ob[0].date[:4] }}〜{{ ob[-1].date[:4] }}年）</span></li>
+    <li><a href="school-concerts.html">現役の定期演奏会</a><span>第{{ school[0].number }}回〜第{{ school[-1].number }}回（{{ school[0].date[:4] }}〜{{ school[-1].date[:4] }}年）</span></li>
+    <li><a href="other-records.html">そのほかの記録</a><span>吹奏楽祭、アンサンブルコンテスト、膳所吹奏楽団</span></li>
+    <li><a href="senbatsu2018.html">2018年 選抜高校野球の応援</a><span>現役とOB約30名が甲子園で演奏</span></li>
+  </ul>
+  <p>曲目が抜けている回があります。覚えている方は事務局までお知らせください。</p>
+</section>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% macro li(p) %}<li>{{ p.t }}{% if p.sub %}<ul>{% for s in p.sub %}{{ li(s) }}{% endfor %}</ul>{% endif %}</li>{% endmacro %}{% block main %}
+<h1>{{ title }}</h1>
+{{ body }}
+<nav class="jump" aria-label="回を選ぶ">{% for c in items|reverse %}<a href="#c{{ c.number }}">{{ c.number }}</a>{% endfor %}</nav>
+{% for c in items|reverse %}
+<section class="concert" id="c{{ c.number }}">
+  <header>
+    <h2>第{{ c.number }}回{% if c.note %}<small>{{ c.note }}</small>{% endif %}</h2>
+    <p>{{ c.date }}<br>{{ c.venue }}{% if c.conductor %}<br>指揮: {{ c.conductor }}{% endif %}</p>
+    {% if c.cover %}<img src="{{ c.cover }}" alt="第{{ c.number }}回の{{ 'チラシ' if c.announced else 'プログラム表紙' }}" loading="lazy">{% endif %}
+    {% if c.pdf %}<p><a href="{{ c.pdf }}">プログラム（PDF）</a></p>{% endif %}
+  </header>
+  <div class="program">
+  {% if c.announced %}<p class="hint">曲目は開催前の案内によるものです。</p>{% endif %}
+  {% for s in c.sections %}<h3>{{ s.name }}{% if s.conductor %}<small>指揮: {{ s.conductor }}</small>{% endif %}</h3>
+  {% if s.pieces %}<ul>{% for p in s.pieces %}{{ li(p) }}{% endfor %}</ul>{% endif %}
+  {% else %}<p class="hint">曲目を探しています。覚えている方、プログラムをお持ちの方は事務局までお知らせください。</p>{% endfor %}
+  </div>
+</section>{% endfor %}{% endblock %}
