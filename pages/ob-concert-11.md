@@ -9,7 +9,7 @@ description: 2027年7月18日に大津市民会館で開く、膳所高等学校
 
 [出演者・当日スタッフの申し込み（Googleフォーム）](https://forms.gle/1epNxkB4zhFHqVaz9)
 
-## プログラム
+## プログラム（予定）
 
 ### 第1部 OBステージ
 
