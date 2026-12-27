@@ -52,3 +52,4 @@ footer{border-top:1px solid var(--line);padding-block:24px 48px;display:flex;fle
 .next+.news{margin-top:32px}.next p a:not(.btn){font-weight:700}
 @media(max-width:860px){.menu div{display:grid;grid-template-columns:repeat(2,1fr);padding:0}.menu a{padding:10px 20px;border-bottom:1px solid #3a6d7a;font-size:.95rem}.menu a:nth-child(odd){border-right:1px solid #3a6d7a}.banner{min-height:150px}}
 @media(max-width:480px){.news{grid-template-columns:1fr;gap:0}.news dd{margin-bottom:14px}.news dt{color:var(--mute);font-size:.9rem}}
+.photo{display:block;max-width:100%;height:auto;border:1px solid var(--line)}
