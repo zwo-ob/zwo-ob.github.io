@@ -13,7 +13,7 @@
 | 会則 | `pages/rules.md` |
 | 見た目 | `templates/`、`assets/style.css` |
 
-GitHubの画面でファイルを開き、鉛筆のボタンから編集できます。保存するときは「新しいブランチを作ってプルリクエストを出す」方を選び、ほかの人が確認してから取り込んでください。
+GitHubの画面でファイルを開き、鉛筆のボタンから編集できます。保存するときは「新しいブランチを作ってプルリクエストを出す」方を選び、内容を確かめてから取り込んでください。
 
 ## 表紙とプログラムの画像
 
@@ -36,6 +36,6 @@ python build.py
 
 1. Settings → Pages → Source を「GitHub Actions」にする
 2. このフォルダの中身を `main` に入れる（`.github` フォルダも忘れずに）
-3. Settings → Branches で、`main` への変更に1名以上の承認を必須にする
+3. 担当者が替わっても管理を続けられるよう、organizationの管理者（Owner）を2名以上にする
 
 公開先: https://zwo-ob.github.io/
