@@ -845,6 +845,7 @@
   cancelled: true
   date: 2020年3月27日
   venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
   sections:
   - name: I部
     pieces:
@@ -863,6 +864,7 @@
 - number: 38
   date: 2021年3月25日
   venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
   sections:
   - name: I部
     pieces:
@@ -878,6 +880,7 @@
 - number: 39
   date: 2022年3月25日・26日
   venue: 大津市民会館大ホール
+  conductor: 本間 匡夫
   sections:
   - name: I部
     pieces:
@@ -905,6 +908,7 @@
 - number: 40
   date: 2023年3月27日
   venue: びわ湖ホール大ホール
+  conductor: 本間 匡夫
   sections:
   - name: I部
     pieces:
@@ -927,6 +931,7 @@
 - number: 41
   date: 2024年3月27日
   venue: びわ湖ホール大ホール
+  conductor: 廣森 典子
   sections:
   - name: I部
     pieces:
@@ -950,6 +955,7 @@
 - number: 42
   date: 2025年3月26日
   venue: びわ湖ホール大ホール
+  conductor: 廣森 典子
   sections:
   - name: I部
     pieces:
