@@ -37,7 +37,7 @@ h2 small,h3 small{margin-left:.8em}
 .concert,.year{display:grid;grid-template-columns:210px 1fr;gap:4px 32px;border-top:1px solid var(--line);padding:24px 0;scroll-margin-top:8px}
 .concert h2,.year h3{margin:0;font-size:1.45rem}.concert header p{margin:.3em 0;font-size:.93rem}
 .concert h2 small{display:block;margin:0}
-.concert img{width:150px;height:auto;border:1px solid var(--line);margin-top:8px}
+.concert img{width:150px;height:auto;border:1px solid var(--line);margin-top:8px}.scans{display:flex;flex-wrap:wrap;gap:0 14px;align-items:flex-start}.scans a{font-size:.9rem}.scans a img{display:block}
 .program h3:first-child{margin-top:.2em}.program ul{margin:.2em 0;padding-left:1.3em}
 .year{padding:18px 0}.entry+.entry{margin-top:16px}.entry h4{margin:0;font-size:.98rem}
 .year dl{display:grid;grid-template-columns:3.2em 1fr;margin:0;gap:2px 8px}.year dt{color:var(--mute)}.year dd{margin:0}
