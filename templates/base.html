@@ -11,10 +11,11 @@
 <a class="skip" href="#main">本文へ</a>
 <header class="top">
   <a class="brand" href="index.html"><span>膳所高等学校</span> 吹奏楽班OB会</a>
-  <nav aria-label="メニュー">
-  {% for f,t in nav %}<a href="{{ f }}"{% if f==file %} aria-current="page"{% endif %}>{{ t }}</a>
-  {% endfor %}</nav>
 </header>
+<nav class="menu" aria-label="メニュー"><div>
+  {% for f,t in nav %}<a href="{{ f }}"{% if f==file %} aria-current="page"{% endif %}>{{ t }}</a>
+  {% endfor %}</div></nav>
+{% block banner %}{% endblock %}
 <main id="main">
 {% block main %}<article class="prose"><h1>{{ title }}</h1>
 {{ body }}</article>{% endblock %}
