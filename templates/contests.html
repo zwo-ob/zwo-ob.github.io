@@ -9,5 +9,5 @@
     <dl>{% if e.conductor %}<dt>指揮</dt><dd>{{ e.conductor }}</dd>{% endif %}
     {% if e.pieces %}<dt>曲目</dt><dd>{% for p in e.pieces %}{{ p.t }}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>{% endif %}
     {% if e.results %}<dt>結果</dt><dd>{% for r in e.results %}{{ r.t }}{% if r.note %} <small>（{{ r.note }}）</small>{% endif %}{% if r.video %} <a href="{{ r.video }}">演奏の動画</a>{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>{% endif %}</dl></div>
-  {% else %}<p class="hint">この年の記録を探しています。</p>{% endfor %}</div>
+  {% else %}<p class="hint">{% if y.cancelled %}新型ウイルスの影響で、コンクールは中止になりました。{% else %}この年の記録を探しています。{% endif %}</p>{% endfor %}</div>
 </section>{% endfor %}{% endfor %}{% endblock %}
