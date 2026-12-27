@@ -7,8 +7,8 @@
   <header>
     <h2>第{{ c.number }}回{% if c.note %}<small>{{ c.note }}</small>{% endif %}{% if c.cancelled %}<small>開催中止</small>{% endif %}</h2>
     <p>{{ c.date }}<br>{{ c.venue }}{% if c.conductor %}<br>指揮: {{ c.conductor }}{% endif %}</p>
-    {% if c.cover %}<img src="{{ c.cover }}" alt="第{{ c.number }}回の{{ 'チラシ' if c.announced else 'プログラム表紙' }}" loading="lazy">{% endif %}
-    {% if c.pdf %}<p><a href="{{ c.pdf }}">プログラム（PDF）</a></p>{% endif %}
+    {% if c.cover or c.program %}<div class="scans">{% if c.cover %}<img src="{{ c.cover }}" alt="第{{ c.number }}回の{{ 'チラシ' if c.announced else 'プログラム表紙' }}" loading="lazy">{% endif %}
+    {% if c.program %}<a href="{{ c.program }}"><img src="{{ c.program }}" alt="第{{ c.number }}回のプログラム" loading="lazy">プログラムを拡大</a>{% endif %}</div>{% endif %}
   </header>
   <div class="program">
   {% if c.announced %}<p class="hint">曲目は開催前の案内によるものです。</p>{% endif %}
