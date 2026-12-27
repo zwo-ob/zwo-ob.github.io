@@ -45,7 +45,7 @@ for p in sorted((R / "pages").glob("*.md")):
     _, head, body = p.read_text(encoding="utf-8").split("---\n", 2)
     meta = yaml.safe_load(head)
     body = body.replace("{{email}}", site["email_display"]).replace("{{join_form}}", site["join_form"])
-    html = jinja2.utils.markupsafe.Markup(markdown.markdown(body, extensions=["tables", "sane_lists", "toc"]))
+    html = jinja2.utils.markupsafe.Markup(markdown.markdown(body, extensions=["tables", "sane_lists", "toc", "attr_list"]))
     f = p.stem + ".html"
     items = {"ob": ob, "school": school}.get(meta.get("items"))
     (OUT / f).write_text(env.get_template(meta.get("template", "base.html")).render(**base, **{k: v for k, v in meta.items() if k not in ("items", "template")}, items=items, body=html, file=f), encoding="utf-8")
