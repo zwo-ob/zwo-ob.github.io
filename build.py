@@ -23,7 +23,7 @@ site, ob, school, contests = map(load, ("site", "ob_concerts", "school_concerts"
 for items, p in ((ob, "ob"), (school, "school")):
     items.sort(key=lambda c: c["number"])
     for c in items:
-        for key, d, exts in (("cover", "covers", "jpg png"), ("pdf", "programs", "pdf")):
+        for key, d, exts in (("cover", "covers", "jpg png"), ("program", "programs", "jpg png")):
             for x in exts.split():
                 f = f"assets/{d}/{p}-{c['number']:02d}.{x}"
                 if (R / f).exists():
