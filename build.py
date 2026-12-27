@@ -31,10 +31,9 @@ for items, p in ((ob, "ob"), (school, "school")):
 contests.sort(key=lambda y: y["year"])
 for y in contests:
     y["decade"] = y["year"] // 10 * 10
-    y["kansai"] = any("関西" in r["t"] for e in y["entries"] for r in e.get("results", []))
 
-nav = [("about.html", "OB会について"), ("join.html", "入会・会費・現役支援"), ("ob-concerts.html", "OB演奏会"),
-       ("school-concerts.html", "現役演奏会"), ("contests.html", "コンクール"), ("other-records.html", "そのほかの記録")]
+nav = [("index.html", "ホーム"), ("news.html", "お知らせ"), ("about.html", "OB会について"), ("join.html", "入会・支援"), ("ob-concerts.html", "OB演奏会"),
+       ("school-concerts.html", "現役演奏会"), ("contests.html", "コンクール"), ("other-records.html", "ほかの記録")]
 env = jinja2.Environment(loader=jinja2.FileSystemLoader(R / "templates"), autoescape=True, undefined=jinja2.ChainableUndefined)
 shutil.rmtree(OUT, ignore_errors=True)
 OUT.mkdir()

@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block main %}
+<h1>{{ title }}</h1>
+{% if site.next_event %}<section class="next">
+  <h2>次の予定</h2>
+  <p><strong>{{ site.next_event.title }}</strong><br>{{ site.next_event.date }}　{{ site.next_event.place }}{% if site.next_event.note %}<br>{{ site.next_event.note }}{% endif %}</p>
+  {% if site.next_event.url %}<p><a class="btn" href="{{ site.next_event.url }}">募集要項を見る</a></p>{% endif %}
+</section>{% endif %}
+<dl class="news">{% for n in site.news %}<dt>{{ n.date }}</dt><dd>{% if n.url %}<a href="{{ n.url }}">{{ n.text }}</a>{% else %}{{ n.text }}{% endif %}</dd>{% endfor %}</dl>
+{{ body }}{% endblock %}
