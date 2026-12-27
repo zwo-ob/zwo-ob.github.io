@@ -11,7 +11,7 @@
     {% if c.program %}<a href="{{ c.program }}"><img src="{{ c.program }}" alt="第{{ c.number }}回のプログラム" loading="lazy">プログラムを拡大</a>{% endif %}</div>{% endif %}
   </header>
   <div class="program">
-  {% if c.announced %}<p class="hint">曲目は開催前の案内によるものです。</p>{% endif %}
+  {% if c.announced %}<p class="hint">{{ c.source or '曲目は開催前の案内によるものです。' }}</p>{% endif %}
   {% if c.cancelled %}<p class="hint">新型ウイルスの影響で中止になりました。日付、会場、曲目は、作成されていたプログラムによるものです。</p>{% endif %}
   {% for s in c.sections %}<h3>{{ s.name }}{% if s.conductor %}<small>指揮: {{ s.conductor }}</small>{% endif %}</h3>
   {% if s.pieces %}<ul>{% for p in s.pieces %}{{ li(p) }}{% endfor %}</ul>{% endif %}
