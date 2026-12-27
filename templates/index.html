@@ -12,7 +12,7 @@
 </section>
 <section class="records">
   <h2>演奏の記録</h2>
-  <p class="covers">{% for c in (school|selectattr('cover')|list)[-7:]|reverse %}<a href="school-concerts.html#c{{ c.number }}"><img src="{{ c.cover }}" alt="現役の第{{ c.number }}回定期演奏会 プログラム表紙" loading="lazy"></a>{% endfor %}</p>
+  <p class="covers">{% for c in (ob|selectattr('cover')|list)[-7:]|reverse %}<a href="ob-concerts.html#c{{ c.number }}"><img src="{{ c.cover }}" alt="第{{ c.number }}回OB合同演奏会の{{ 'チラシ' if c.announced else 'プログラム表紙' }}" loading="lazy"></a>{% endfor %}</p>
   <ul>
     <li><a href="ob-concerts.html">OB合同演奏会</a><span>第{{ ob[0].number }}回〜第{{ ob[-1].number }}回（{{ ob[0].date[:4] }}〜{{ ob[-1].date[:4] }}年）</span></li>
     <li><a href="school-concerts.html">現役の定期演奏会</a><span>第{{ school[0].number }}回〜第{{ school[-1].number }}回（{{ school[0].date[:4] }}〜{{ school[-1].date[:4] }}年）</span></li>
