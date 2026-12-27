@@ -1,5 +1,5 @@
 """data/ と pages/ から _site/ にサイトを作る。使い方: pip install -r requirements.txt && python build.py"""
-import re, shutil, sys
+import hashlib, re, shutil, sys
 from pathlib import Path
 import jinja2, markdown, yaml
 
@@ -38,7 +38,9 @@ env = jinja2.Environment(loader=jinja2.FileSystemLoader(R / "templates"), autoes
 shutil.rmtree(OUT, ignore_errors=True)
 OUT.mkdir()
 shutil.copytree(R / "assets", OUT / "assets", ignore=shutil.ignore_patterns("approved.txt", ".gitkeep"))
-base = dict(site=site, nav=nav, ob=ob, school=school, contests=contests)
+# 見た目を変えたとき、閲覧側に残った古い style.css が使われないようにする
+css_version = hashlib.sha256((R / "assets/style.css").read_bytes()).hexdigest()[:8]
+base = dict(css_version=css_version, site=site, nav=nav, ob=ob, school=school, contests=contests)
 for p in sorted((R / "pages").glob("*.md")):
     _, head, body = p.read_text(encoding="utf-8").split("---\n", 2)
     meta = yaml.safe_load(head)
@@ -56,6 +58,7 @@ for f in OUT.glob("*.html"):
         if re.match(r"https?:|mailto:", u):
             continue
         name, _, anchor = u.partition("#")
+        name = name.split("?")[0]
         t = OUT / name if name else f
         if not t.exists():
             errors.append(f"リンク切れ: {f.name} → {u}")

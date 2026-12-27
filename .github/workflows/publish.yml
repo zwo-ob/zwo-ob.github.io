@@ -6,6 +6,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+# 続けて更新したときに、古い公開が新しい公開を上書きしないよう順番に動かす
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
