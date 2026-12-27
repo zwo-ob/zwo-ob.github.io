@@ -333,10 +333,12 @@
   sections:
   - name: Stage 1 －Drill Stage
     pieces:
-    - t: '?'
+    - t: The First Step ～This is a small step for humanity but giant for you and ZEZE H.S. brass band～
+      sub:
+      - t: 演奏した曲は不明
   - name: Stage 2
     pieces:
-    - t: イタリア奇想曲 (P.Tchaikowsky)
+    - t: イタリア奇想曲 (P.Tchaikowsky/ウィンターボトム 編)
     - t: 組曲 「くるみ割り人形」より (P.Tchaikowsky)
       sub:
       - t: 小序曲 "Overture Miniature"
