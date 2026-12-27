@@ -692,7 +692,30 @@
 - number: 28
   date: 2011年3月28日
   venue: 大津市民会館大ホール
-  sections: []
+  conductor: 平野 正信
+  sections:
+  - name: 第１部
+    pieces:
+    - t: キャンディード序曲 (Leonard Bernstein/Walter Beeler 編)
+    - t: デリー地方のアイルランド民謡 (Edited by R. Mark Rogers)
+    - t: SAGA CANDIDA － 7 Impressions of a Witch Hunt － (Bert Appermont)
+      sub:
+      - t: 1) Opening ―序章
+      - t: 2) Accusations ―告発
+      - t: 3) Innocence (Love) ―愛
+      - t: 4) Tango ―タンゴ
+      - t: 5) Sabbath ―悪魔召喚
+      - t: 6) Death ―死
+      - t: 7) Transformation (Finale) ―転生
+  - name: 第２部
+    pieces:
+    - t: 企画ステージ「Funderful! ～イッツ・ア・フレッシュ ZWO・ワールド～」
+  - name: 第３部
+    pieces:
+    - t: レイダース・マーチ (J.Williams/松尾 善雄 編)
+    - t: Samba de Loves You (数原 晋)
+    - t: サウンド オブ ミュージック メドレー (Richard Rodgers & Oscar Hammerstein II/岩井 直溥 編)
+    - t: ダンシング・シスター (M.メイヤーズ/井上 望 編)
 - number: 29
   date: 2012年3月27日
   venue: 大津市民会館大ホール
