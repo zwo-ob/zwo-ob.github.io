@@ -44,7 +44,9 @@ base = dict(css_version=css_version, site=site, nav=nav, ob=ob, school=school, c
 for p in sorted((R / "pages").glob("*.md")):
     _, head, body = p.read_text(encoding="utf-8").split("---\n", 2)
     meta = yaml.safe_load(head)
-    body = body.replace("{{email}}", site["email_display"]).replace("{{join_form}}", site["join_form"])
+    body = body.replace("{{email}}", site["email_display"])
+    for name, url in site["short_urls"].items():
+        body = body.replace("{{" + name + "}}", url)
     html = jinja2.utils.markupsafe.Markup(markdown.markdown(body, extensions=["tables", "sane_lists", "toc", "attr_list"]))
     f = p.stem + ".html"
     items = {"ob": ob, "school": school}.get(meta.get("items"))
@@ -55,6 +57,15 @@ for p in sorted((R / "pages").glob("*.md")):
 SITE = "https://zwo-ob.github.io/"
 urls = [SITE] + [SITE + f.name for f in sorted(OUT.glob("*.html")) if f.name != "index.html"]
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+# 短いURL。GitHub Pagesでは /form-join で form-join.html が開くので、そこからフォームへ移す。検索結果には出さない
+for name, url in site["short_urls"].items():
+    f = OUT / f"{name}.html"
+    if not re.fullmatch(r"[a-z0-9-]+", name) or f.exists():
+        errors.append(f"短いURLに使えない名前です: {name}")
+    elif not url.startswith("https://"):
+        errors.append(f"短いURLの移り先は https:// で始めてください: {name}")
+    else:
+        f.write_text(env.get_template("redirect.html").render(url=url, site=site), encoding="utf-8")
 shutil.copytree(R / "static", OUT, dirs_exist_ok=True)  # そのままの形で一番上に置くファイル
 
 # サイト内のリンク切れを調べる

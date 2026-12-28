@@ -8,6 +8,7 @@
 |---|---|
 | 次の予定、お知らせ | `data/site.yml` |
 | OB演奏会、現役演奏会、コンクールの記録 | `data/ob_concerts.yml`、`data/school_concerts.yml`、`data/contests.yml` |
+| 短いURL（`/form-join` など）の移り先 | `data/site.yml` の `short_urls` |
 | 役員、総会、連絡方法 | `pages/about.md` |
 | 入会、会費、口座 | `pages/join.md` |
 | 会則 | `pages/rules.md` |
