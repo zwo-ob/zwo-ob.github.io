@@ -51,6 +51,10 @@ for p in sorted((R / "pages").glob("*.md")):
     (OUT / f).write_text(env.get_template(meta.get("template", "base.html")).render(**base, **{k: v for k, v in meta.items() if k not in ("items", "template")}, items=items, body=html, file=f), encoding="utf-8")
 (OUT / "index.html").write_text(env.get_template("index.html").render(**base, file="index.html"), encoding="utf-8")
 (OUT / ".nojekyll").touch()
+# 検索エンジンに全ページを知らせる一覧。ページを増やすと自動で加わる
+SITE = "https://zwo-ob.github.io/"
+urls = [SITE] + [SITE + f.name for f in sorted(OUT.glob("*.html")) if f.name != "index.html"]
+(OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
 shutil.copytree(R / "static", OUT, dirs_exist_ok=True)  # そのままの形で一番上に置くファイル
 
 # サイト内のリンク切れを調べる
