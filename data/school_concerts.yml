@@ -16,7 +16,7 @@
     pieces:
     - t: ポップス描写曲 メインストリートで (岩井 直溥)
     - t: ウィ アー オール アローン (B.スキャッグス)
-    - t: フックト オン クラシックス (小島 里見編曲)
+    - t: フックト オン クラシックス (小島 里美編曲)
     - t: ストレンジャー イン パラダイス (G.フォレスト)
     - t: フィール ソー グッド (C.マンジョーネ)
     - t: 日本のわらべ歌 (兼田 敏)
@@ -37,7 +37,7 @@
     conductor: 若代 孝三
     pieces:
     - t: 海の歌 (レックス・ミッチェル)
-    - t: 舞踏組曲「三角帽子」より (アヌエル・デ・ファリア)
+    - t: 舞踏組曲「三角帽子」より (マヌエル・デ・ファリア)
       sub:
       - t: 粉屋の踊り
       - t: 終幕の踊り
@@ -88,7 +88,7 @@
 - number: 4
   date: 1987年4月2日
   venue: 大津市民会館大ホール
-  conductor: 若代 孝三、井沢 陽
+  conductor: 森島 洋一、井沢 陽
   sections:
   - name: Stage I
     pieces:
@@ -115,7 +115,7 @@
 - number: 5
   date: 1988年3月21日
   venue: 大津市民会館大ホール
-  conductor: 若代 孝三、目片 利道
+  conductor: 森島 洋一、目片 利通
   sections:
   - name: Stage I
     pieces:
@@ -170,7 +170,7 @@
   sections:
   - name: Stage I
     pieces:
-    - t: かじ屋のポルカ (J.シュトラウス)
+    - t: かじ屋のポルカ (ヨーゼフ・シュトラウス)
     - t: 岸辺のモリー (P.A.グレンジャー)
     - t: 主よ，人の望みの喜びよ (J.S.バッハ)
     - t: 交響曲第８番より 終楽章 (A.ドヴォルザーク)
@@ -182,6 +182,11 @@
   - name: Stage III
     pieces:
     - t: 交響詩「ローマの松」 (O.レスピーギ)
+      sub:
+      - t: '1. ボルゲーゼ荘の松'
+      - t: '2. カタコンブ付近の松'
+      - t: '3. ジャニコロの松'
+      - t: '4. アッピア街道の松'
   - name: Encore
     pieces:
     - t: '?'
@@ -262,7 +267,7 @@
     - t: 余興 ～余響まで御一緒に～ (余興企画部)
   - name: Stage III
     pieces:
-    - t: 吹奏楽のためのラプソディー (外山 雄三/藤田 玄幡編曲)
+    - t: 吹奏楽のためのラプソディー (外山 雄三/藤田 玄播編曲)
     - t: 吹奏楽のための木挽歌 (小山 清茂)
   - name: Encore
     pieces:
@@ -274,23 +279,27 @@
   sections:
   - name: Stage I
     pieces:
-    - t: ブルー・インパルス (斉藤 高順)
+    - t: ブルー・インパルス (斎藤 高順)
     - t: 古祀 (保科 洋)
     - t: シチリア島の夕べの祈り (Giuseppe Verdi)
   - name: Stage II
     pieces:
     - t: 目撃者 (野呂 一生 /真島 俊夫編曲)
+      sub:
+      - t: 'Drum: 花石 眞人'
     - t: クラリネットとバンドのための "メモリーズ・オブ・ユー" (Eubie Blake /真島 俊夫編曲)
+      sub:
+      - t: 'Solo Clarinet: 若代 孝三'
     - t: 余興 (余興企画部)
   - name: Stage III
     pieces:
-    - t: 組曲 「道化師」より (Domitri Kabalevsky /藤田 玄幡編曲)
+    - t: 組曲 「道化師」より (Dmitri Kabalevsky /藤田 玄播編曲)
       sub:
       - t: Prologue
-      - t: Comedian's Gallop
+      - t: Comedians' Gallop
       - t: March
       - t: Waltz
-      - t: Pantmime
+      - t: Pantomime
       - t: Intermezzo
       - t: Little Lyrical Scene
       - t: Gavotte
@@ -538,7 +547,7 @@
     - t: おさかな天国 (柴矢 俊彦 /山里 佐和子編曲)
     - t: The Splendid Field (田所 理央)
     - t: フィンガー５ メドレー (井上 忠夫, 都倉 俊一 /山里 佐和子編曲)
-    - t: シルクロード (喜太郎 /藤田 玄幡編曲)
+    - t: シルクロード (喜太郎 /藤田 玄播編曲)
     - t: スーパーカリフラジリスティックエクスピアリドーシャス (Richard M. Sherman, Robert B. Sherman /星出 尚志編曲)
   - name: Encore
     pieces:
