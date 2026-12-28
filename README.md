@@ -12,6 +12,7 @@
 | 入会、会費、口座 | `pages/join.md` |
 | 会則 | `pages/rules.md` |
 | 見た目 | `templates/`、`assets/style.css` |
+| Google Search Consoleの確認ファイル（消すと確認が外れます） | `static/` |
 
 GitHubの画面でファイルを開き、鉛筆のボタンから編集できます。保存するときは「新しいブランチを作ってプルリクエストを出す」方を選び、内容を確かめてから取り込んでください。
 
