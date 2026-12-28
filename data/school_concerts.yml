@@ -364,16 +364,21 @@
   - name: Stage 1
     pieces:
     - t: 管楽器のための古典組曲 (伊藤 康英)
+      sub:
+      - t: 'I. タンゴ風アルマンド'
+      - t: 'II. シャコンヌ風サラバンド'
+      - t: 'III. ハバネラ風ガヴォット'
+      - t: 'IV. サパテアード風ジーグ'
     - t: 組曲第７番ト短調より「サラバンド」 (G.F.ヘンデル)
     - t: 「アラディン」組曲より (C.ニールセン)
       sub:
-      - t: 1. マーチ
+      - t: 1. 行進曲
       - t: 2. アラディンの踊りと朝霧の踊り
       - t: 7. 黒人の踊り
   - name: Stage 2
     pieces:
     - t: コンサートマーチ 「テイク・オフ」 (建部 知弘)
-    - t: ディズニー・ファンティイリュージョン (Takashi Hoshibe編曲)
+    - t: ディズニー・ファンティリュージョン！ (星出 尚志編曲)
     - t: 企画ステージ「春の大地」
   - name: Stage 3 －Drill Stage
     pieces:
@@ -523,7 +528,7 @@
       sub:
       - t: March
       - t: Melody
-      - t: Rug
+      - t: Rag
       - t: Gallop
   - name: 第２部
     pieces:
@@ -552,14 +557,14 @@
     - t: 第５組曲 (Alfred Reed)
   - name: 第２部
     pieces:
-    - t: 企画ステージ
+    - t: 企画ステージ「Will」
   - name: 第３部
     pieces:
     - t: サンダーバード (森田 一浩編曲)
-    - t: 銀の龍の背にのって (中島 みゆき)
-    - t: 宮崎駿 アニメ・メドレー (久石 譲)
+    - t: 銀の龍の背に乗って (中島 みゆき /山下 国俊編曲)
+    - t: 宮崎駿 アニメ・メドレー (久石 譲 /小島 里美編曲)
     - t: DISCO 70's (山下 国俊編曲)
-    - t: Under The Sea (Aran Menken)
+    - t: Under The Sea (Alan Menken /J.ノヴァーク編曲)
   - name: Encore
     pieces:
     - t: 女子十二楽坊「奇跡」(梁剣峰 /山里佐和子編曲)
@@ -579,7 +584,7 @@
   - name: 第3部
     pieces:
     - t: Mission:IMPOSSIBLE (Lalo Schifrin /山下 国俊編曲)
-    - t: 人生のメリーゴーランド～「ハウルの動く城」より (久石 譲)
+    - t: 人生のメリーゴーランド～「ハウルの動く城」より (久石 譲 /小島 里美編曲)
     - t: メインストリート・エレクトリカル・パレード (佐橋 俊彦編曲)
     - t: スターウォーズ・コンサート・セレクション (J.ウィリアムズ /真島 俊夫編曲)
   - name: Encore
@@ -595,7 +600,7 @@
     - t: Merry-Go-Round (P.スパーク)
     - t: Winds of Morocco (R.シェルドン)
     - t: マーチ「春風」 (南 俊明)
-    - t: AWAYDAY (A.ゴープ)
+    - t: AWAYDAY (A.ゴーブ)
   - name: 第2部
     pieces:
     - t: 企画ステージ 自作劇「わたしのたからもののたからものはわたし」
@@ -628,7 +633,7 @@
   - name: 第3部
     pieces:
     - t: チャンピオーネ (ORANGE RANGE /山下 国俊編曲)
-    - t: アメリカン・グラフィティX (岩井 直博編曲)
+    - t: アメリカン・グラフィティX (岩井 直溥編曲)
     - t: 虹の彼方に (H.アーレン /森田 一浩編曲)
     - t: ユーロビート・ディズニー・メドレー (磯崎 敦博編曲)
   - name: Encore
@@ -644,6 +649,12 @@
     - t: コンサート・マーチ「メイド・イン・ヨーロッパ」 (パヴェル・スタニェク)
     - t: 第５組曲「インターナショナル・ダンス」より第２楽章 サラバンド (アルフレッド・リード)
     - t: 十二夜 (アルフレッド・リード)
+      sub:
+      - t: 'I. 前奏曲、イリリア'
+      - t: 'II. ヴァイオラとオーシーノ'
+      - t: 'III. 陽気な共謀者達'
+      - t: 'IV. 牢獄の中のマルヴォーリオの嘆き'
+      - t: 'V. 二つの結婚、そしてすべてよし！'
   - name: 第２部
     pieces:
     - t: 自作劇「Sign～過去からの贈りもの～」
@@ -652,7 +663,7 @@
     - t: HERO～Main Title～ (服部 隆之/山里 佐和子 編)
     - t: I should be so lucky (M.Stock、M.Aitken、P.Waterman/野崎 雅久 編)
     - t: Time to say goodbye (ドン・キャンベル 編)
-    - t: Don't stop me now (フレディ・マーキュリー/郷山 幹男 編)
+    - t: Don't stop me now (フレディ・マーキュリー/郷間 幹男 編)
 - number: 26
   date: 2009年3月26日
   venue: 大津市民会館大ホール
@@ -663,15 +674,22 @@
     - t: Viva Musica! (A.Reed)
     - t: ヨークシャー・バラード (J.Barnes)
     - t: タンタン - 太陽の神殿 - (Dirk Brosse)
+      sub:
+      - t: 'I. 序奏: 太陽の神殿～インカ皇帝ラスカル・カパック'
+      - t: 'II. キャンプファイアーが燃え盛るとき'
+      - t: 'III. 教授のワルツ'
+      - t: 'IV. 友情よ、どうか永遠に'
+      - t: 'V. 業火'
+      - t: 'VI. 太陽、終曲'
   - name: 第２部
     pieces:
     - t: 自作劇「Second Message ～桜色の奇跡～」
   - name: 第３部
     pieces:
-    - t: ガレリオ OP (vs. ～知覚と快楽の螺旋～) (福山 雅治/小島 里美 編)
+    - t: ガリレオ OP (vs. ～知覚と快楽の螺旋～) (福山 雅治/小島 里美 編)
     - t: Sparkling Samba (Gilbert Tinner)
     - t: 篤姫 (吉俣 良/高木 登古 編)
-    - t: カトゥーン・ヒーローズ (AQUA/Frank Bernaerts 編)
+    - t: カートゥーン・ヒーローズ (AQUA/Frank Bernaerts 編)
 - number: 27
   date: 2010年3月30日
   venue: 大津市民会館大ホール
@@ -682,6 +700,14 @@
     - t: CREST of HONOR (David Gillingham)
     - t: 主よ、人の望みの喜びよ (Johann Sebastian Bach/Alfred Reed 編)
     - t: 宇宙の音楽 (Philip Sparke)
+      sub:
+      - t: 'I. t=0'
+      - t: 'II. ビッグバン'
+      - t: 'III. 孤独な惑星'
+      - t: 'IV. 小惑星帯と流星群'
+      - t: 'V. 宇宙の音楽'
+      - t: 'VI. ハルモニア'
+      - t: 'VII. 未知'
   - name: 第２部
     pieces:
     - t: 自作劇「delicious ～ありがとうの魔法～」
@@ -882,7 +908,7 @@
     - t: ドラゴンの年（2017年版） （フィリップ・スパーク）
   - name: 第II部
     pieces:
-    - t: 映画「ジェラシック・パーク」よりサウンドトラック・ハイライト (ジョン・ウィリアムズ/ポール・ラヴェンダー 編)
+    - t: 映画「ジュラシック・パーク」よりサウンドトラック・ハイライト (ジョン・ウィリアムズ/ポール・ラヴェンダー 編)
     - t: 企画ステージ “Power Of Music”
     - t: エル・クンバンチェロ （ラファエル・エルナンデス/岩井 直溥 編）
     - t: ラ・ラ・ランド （ジャスティン・ハーウィッツ/天野 正道 編）
