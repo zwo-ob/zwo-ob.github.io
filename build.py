@@ -51,6 +51,7 @@ for p in sorted((R / "pages").glob("*.md")):
     (OUT / f).write_text(env.get_template(meta.get("template", "base.html")).render(**base, **{k: v for k, v in meta.items() if k not in ("items", "template")}, items=items, body=html, file=f), encoding="utf-8")
 (OUT / "index.html").write_text(env.get_template("index.html").render(**base, file="index.html"), encoding="utf-8")
 (OUT / ".nojekyll").touch()
+shutil.copytree(R / "static", OUT, dirs_exist_ok=True)  # そのままの形で一番上に置くファイル
 
 # サイト内のリンク切れを調べる
 for f in OUT.glob("*.html"):
