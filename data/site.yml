@@ -2,7 +2,13 @@
 name: 膳所高等学校吹奏楽班OB会
 name_en: Zeze Wind Orchestra Alumni Association
 email_display: zbob_office（あっと）yahoo.co.jp
-join_form: https://docs.google.com/forms/d/e/1FAIpQLSc-jUsPEacmvXt1P1ani8eODwk_oM3eo9g5tvcakEwfguk-GA/viewform
+
+# 短いURL。左の名前で https://zwo-ob.github.io/form-join のようなURLができ、開くと右のフォームへ移ります。
+# 行を足すと短いURLが増えます。フォームが替わったら右側だけを書き換えます。
+short_urls:
+  form-join: https://docs.google.com/forms/d/e/1FAIpQLSc-jUsPEacmvXt1P1ani8eODwk_oM3eo9g5tvcakEwfguk-GA/viewform
+  form-renew: https://docs.google.com/forms/d/e/1FAIpQLScbh0eVf0e9kLIo5wDbvKoaTxo6vuJg6qCY3gfTQNwYfMojAg/viewform
+  form-obconcert: https://forms.gle/1epNxkB4zhFHqVaz9  # 第11回OB合同演奏会の申し込み
 
 # 次の予定。予定がないときは、下の字下げした行をすべて消します。note と url は省けます。
 next_event:
