@@ -1061,7 +1061,22 @@
   venue: びわ湖ホール大ホール
   conductor: 廣森 典子・柴田 一人
   sections:
-  - name: 演奏曲から
+  - name: I部
     pieces:
-    - t: 歌劇「蝶々夫人」より (ジャコモ・プッチーニ/宍倉 晃 編)
     - t: アルメニアン・ダンス パートI (アルフレッド・リード)
+    - t: 2026年度全日本吹奏楽コンクール課題曲より
+    - t: シンフォニエッタ第6番「息吹の花」 (福島 弘和)
+    - t: 百年祭 (福島 弘和)
+    - t: 歌劇「蝶々夫人」より (ジャコモ・プッチーニ/宍倉 晃 編)
+  - name: II部
+    pieces:
+    - t: 企画ステージ “Movie Move Me”
+      sub:
+      - t: 彼こそが海賊 (Hans Zimmer, Klaus Badelt, Geoffrey Zanelli)
+      - t: Try Everything (Sia Furler/宮川 成治 編)
+      - t: My Heart Will Go On (James Horner/Richard Saucedo 編)
+      - t: Another Day of Sun (Justin Hurwitz/辻 峰拓 編)
+      - t: 君をのせて (久石 譲/小島 里美 編)
+      - t: Overture of the Summer Wars～栄の活躍～The Summer Wars より 栄の活躍・The Summer Wars (松本 晃彦/森田 一浩 編)
+      - t: 「映画『グレイテスト・ショーマン』よりセレクション」より This Is Me (Benj Pasek, Justin Paul/Paul Murtha 編)
+    - t: 蕾 (小渕 健太郎/原田 大雪 編)
