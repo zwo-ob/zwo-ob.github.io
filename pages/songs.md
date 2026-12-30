@@ -27,7 +27,7 @@ title: 校歌と逍遙歌
 
 - 作詞：守谷 信二（当時3年生）
 - 作曲：中江 久哲（卒業生）
-- 制定：1953年（昭和28年）9月（同窓会報[第31号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-31.pdf)による。[第12号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-12w.pdf)では10月）
+- 制定：1953年（昭和28年。同窓会報[第31号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-31.pdf)では9月、[第12号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-12w.pdf)では10月）
 
 演奏は、次の動画で聴けます。
 
