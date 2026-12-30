@@ -19,13 +19,15 @@ title: 校歌と逍遙歌
 
 同窓会報では、校歌は1955年（昭和30年）に完成し、同じ年の10月の体育祭で初めて歌われたとされています。[第27号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-27.pdf)（2010年）も、校歌が替わった年の一つに昭和30年を挙げています。学校の公式サイトの制定年とは違っています。
 
+[第12号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-12w.pdf)（1998年）には、歌詞は1954年（昭和29年）7月、曲は1955年（昭和30年）9月に制定とあります。また[第39号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2022/05/jungido39-2.pdf)（2022年）は、1953年（昭和28年）に生徒会の申し出を受けて校歌を選ぶ委員会が動き出し、先生と生徒の合作として、1955年に今の形になったと伝えています。
+
 （[同窓会報「JUNGIDO」第30号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-30.pdf)（2013年）の「校歌の変遷について（四）」をもとにまとめました。）
 
 ## 逍遙歌
 
 - 作詞：守谷 信二（当時3年生）
 - 作曲：中江 久哲（卒業生）
-- 制定：1953年（昭和28年）9月
+- 制定：1953年（昭和28年）9月（同窓会報[第12号](https://dousoukai.site/zezekoukou/wp-content/uploads/sites/23/2019/12/j-12w.pdf)では10月）
 
 演奏は、次の動画で聴けます。
 
